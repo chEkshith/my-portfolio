@@ -13,7 +13,7 @@
   
   <p><strong>Professional Portfolio with 3D WebGL Starfield, GSAP Scroll Animations, and Secure Serverless Architecture.
   </strong></p>
-  
+
 </div>
 
 ---
